@@ -1,0 +1,2 @@
+datasets/**/*.json filter=lfs diff=lfs merge=lfs -text
+datasets/**/*.pt filter=lfs diff=lfs merge=lfs -text
