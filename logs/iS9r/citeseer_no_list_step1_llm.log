@@ -1,0 +1,90 @@
+INFO 06-02 01:27:17 [__init__.py:239] Automatically detected platform cuda.
+2026-06-02 01:27:19,519 - INFO - loaded paths: high=3730 low=3731
+2026-06-02 01:27:19,519 - __main__ - INFO - loaded paths: high=3730 low=3731
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 06-02 01:27:33 [config.py:717] This model supports multiple tasks: {'embed', 'classify', 'generate', 'score', 'reward'}. Defaulting to 'generate'.
+INFO 06-02 01:27:33 [config.py:2003] Chunked prefill is enabled with max_num_batched_tokens=16384.
+INFO 06-02 01:27:36 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='Qwen/Qwen3-4B-Instruct-2507', speculative_config=None, tokenizer='Qwen/Qwen3-4B-Instruct-2507', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=50000, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=Qwen/Qwen3-4B-Instruct-2507, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"level":3,"custom_ops":["none"],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"use_inductor":true,"compile_sizes":[],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"max_capture_size":512}
+WARNING 06-02 01:27:37 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7fc6c82cee30>
+INFO 06-02 01:27:38 [parallel_state.py:1004] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0
+INFO 06-02 01:27:38 [cuda.py:221] Using Flash Attention backend on V1 engine.
+WARNING 06-02 01:27:38 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+INFO 06-02 01:27:38 [gpu_model_runner.py:1329] Starting to load model Qwen/Qwen3-4B-Instruct-2507...
+INFO 06-02 01:27:40 [weight_utils.py:265] Using model weights format ['*.safetensors']
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:01<00:00,  1.24it/s]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:03<00:00,  1.24s/it]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:03<00:00,  1.15s/it]
+
+INFO 06-02 01:27:45 [loader.py:458] Loading weights took 3.73 seconds
+INFO 06-02 01:27:45 [gpu_model_runner.py:1347] Model loading took 7.5551 GiB and 6.331296 seconds
+INFO 06-02 01:27:58 [backends.py:420] Using cache directory: /root/.cache/vllm/torch_compile_cache/703413af1e/rank_0_0 for vLLM's torch.compile
+INFO 06-02 01:27:58 [backends.py:430] Dynamo bytecode transform time: 12.76 s
+INFO 06-02 01:28:07 [backends.py:118] Directly load the compiled graph(s) for shape None from the cache, took 8.852 s
+INFO 06-02 01:28:15 [monitor.py:33] torch.compile takes 12.76 s in total
+ERROR 06-02 01:28:15 [core.py:396] EngineCore failed to start.
+ERROR 06-02 01:28:15 [core.py:396] Traceback (most recent call last):
+ERROR 06-02 01:28:15 [core.py:396]   File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 387, in run_engine_core
+ERROR 06-02 01:28:15 [core.py:396]     engine_core = EngineCoreProc(*args, **kwargs)
+ERROR 06-02 01:28:15 [core.py:396]   File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 329, in __init__
+ERROR 06-02 01:28:15 [core.py:396]     super().__init__(vllm_config, executor_class, log_stats,
+ERROR 06-02 01:28:15 [core.py:396]   File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 71, in __init__
+ERROR 06-02 01:28:15 [core.py:396]     self._initialize_kv_caches(vllm_config)
+ERROR 06-02 01:28:15 [core.py:396]   File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 133, in _initialize_kv_caches
+ERROR 06-02 01:28:15 [core.py:396]     kv_cache_configs = [
+ERROR 06-02 01:28:15 [core.py:396]   File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 134, in <listcomp>
+ERROR 06-02 01:28:15 [core.py:396]     get_kv_cache_config(vllm_config, kv_cache_spec_one_worker,
+ERROR 06-02 01:28:15 [core.py:396]   File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/core/kv_cache_utils.py", line 699, in get_kv_cache_config
+ERROR 06-02 01:28:15 [core.py:396]     check_enough_kv_cache_memory(vllm_config, kv_cache_spec, available_memory)
+ERROR 06-02 01:28:15 [core.py:396]   File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/core/kv_cache_utils.py", line 545, in check_enough_kv_cache_memory
+ERROR 06-02 01:28:15 [core.py:396]     raise ValueError(
+ERROR 06-02 01:28:15 [core.py:396] ValueError: To serve at least one request with the models's max seq len (50000), (6.87 GiB KV cache is needed, which is larger than the available KV cache memory (2.19 GiB). Based on the available memory,  Try increasing `gpu_memory_utilization` or decreasing `max_model_len` when initializing the engine.
+Process EngineCore_0:
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/PINE/lib/python3.10/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/root/miniconda3/envs/PINE/lib/python3.10/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 400, in run_engine_core
+    raise e
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 387, in run_engine_core
+    engine_core = EngineCoreProc(*args, **kwargs)
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 329, in __init__
+    super().__init__(vllm_config, executor_class, log_stats,
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 71, in __init__
+    self._initialize_kv_caches(vllm_config)
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 133, in _initialize_kv_caches
+    kv_cache_configs = [
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 134, in <listcomp>
+    get_kv_cache_config(vllm_config, kv_cache_spec_one_worker,
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/core/kv_cache_utils.py", line 699, in get_kv_cache_config
+    check_enough_kv_cache_memory(vllm_config, kv_cache_spec, available_memory)
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/core/kv_cache_utils.py", line 545, in check_enough_kv_cache_memory
+    raise ValueError(
+ValueError: To serve at least one request with the models's max seq len (50000), (6.87 GiB KV cache is needed, which is larger than the available KV cache memory (2.19 GiB). Based on the available memory,  Try increasing `gpu_memory_utilization` or decreasing `max_model_len` when initializing the engine.
+Traceback (most recent call last):
+  File "/root/PINE/main_stage2_rebuttal.py", line 279, in <module>
+    process(args)
+  File "/root/PINE/main_stage2_rebuttal.py", line 109, in process
+    filtered_low, filt_stats = low_diversity_filter_rb(
+  File "/root/PINE/path_utils_rebuttal.py", line 146, in low_diversity_filter_rb
+    llm = LLM(model=llm_model_path, trust_remote_code=True, dtype=torch.bfloat16, max_model_len=50000)
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/utils.py", line 1161, in inner
+    return fn(*args, **kwargs)
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 247, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/engine/llm_engine.py", line 510, in from_engine_args
+    return engine_cls.from_vllm_config(
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/llm_engine.py", line 112, in from_vllm_config
+    return cls(vllm_config=vllm_config,
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/llm_engine.py", line 92, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 73, in make_client
+    return SyncMPClient(vllm_config, executor_class, log_stats)
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 494, in __init__
+    super().__init__(
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 398, in __init__
+    self._wait_for_engine_startup()
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 430, in _wait_for_engine_startup
+    raise RuntimeError("Engine core initialization failed. "
+RuntimeError: Engine core initialization failed. See root cause above.

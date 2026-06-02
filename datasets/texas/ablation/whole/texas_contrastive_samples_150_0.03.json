@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "total_samples": 4,
+    "total_unique_nl_texts": 7,
+    "statistics": {
+      "training_samples": 4,
+      "avg_positives_per_sample": 1.0,
+      "avg_negatives_per_sample": 0.0
+    }
+  },
+  "nl_text_pool": [
+    "CS 351: LISP and Symbolic Programming;Instructor; Raymond J. Mooney;Teaching Assistant; Sowmya Ramachandran;Time and Place;Tu-Th 12:30-2:00, GEO 112;Course Information;Click here for the course information sheet;,the course syllabus, and information;on how to use Lisp (see also;UT Allegro info page).;Text;Paradigms of Artificial Intelligence Programming: Case Studies in Common Lisp;Assignments;See the files in /u/mooney/cs351-code on the department network;for code and traces.; Homework 1; Homework 2; Homework 3; Homework 4;Old Tests; Test 1; Test 2;|The hyperlink exists because the CS 351 course page mentions Raymond J. Mooney as the instructor and references his homepage for course information and Lisp usage. His homepage lists CS 351 and related courses, establishing a direct connection between the course content and the instructor's profile.|Raymond J. Mooney's Homepage;Raymond J. Mooney;Associate Professor of Computer;Sciences, The University of Texas at Austin.; B.S. in Computer Engineering, University of Illinois at Urbana/Champaign, 1983; M.S. in Computer Science, University of Illinois at Urbana/Champaign, 1985; Ph.D. in Computer Science, University of Illinois at Urbana/Champaign,;1988;Research Interests;My current research interests in artificial intelligence are primarily;in the area of machine learning. They include:; Natural Language Acquisition: Learning parsers, lexicons,; information extraction, and word sense disambiguation from examples.; Inductive Logic Programming: Learning Prolog programs from examples.; Knowledge-Base and Theory Refinement: Automatically modifying rule bases and Bayesian networks; to fit empirical data.; Search-Control Acquisition: Learning to improve planning efficiency and quality.; Comparing and combining neural-network and symbolic learning.;For more information and publications, see the;machine learning home page .;Here's my vita and my finger information.;Course Information;Fall 1996; CS 351: LISP and Symbolic Programming; CS 395T: Machine Learning;Spring 1997; CS 395T: Artificial Intelligence II;Personal History;I grew up in the 60's and 70's in the small town of O'Fallon Illinois where;starting in 1975 I attended O'Fallon;Township Highschool. Starting in the fall of 1979, I went to the University of Illinois in Champaign-Urbana;to obtain all of the degrees listed above. In December 1987, I completed my;Ph.D. thesis in the Explanation-Based Learning;Group under the direction of Prof.;Gerald Dejong and then began my position here in The Department of Computer Sciences at the The University of Texas at Austin.;Contact Information; Office:;4.130B Taylor Hall, (512) 471-9558; Email address:;mooney@cs.utexas.edu; Fax:;(512) 471-8885; Postal address:;Department of Computer Sciences;The University of Texas at Austin;Austin,;Texas;78712-1188;U.S.A.; Home address:;11919 Meadowfire Dr.;Austin,; Texas 78758;U.S.A.;",
+    "CS 395T: Introduction to Artificial Intelligence II;Instructor; Raymond J. Mooney;Time and Place;Spring 1997, TuTh 11:00 -- 12:30, Taylor Hall 3.144;Course Information;Click here for the course information sheet;and the course syllabus;(from last year, to be updated).;See the files in /u/mooney/ai2-code on the department network;for code and traces.;Assignments;",
+    "CS 395T: Machine Learning;Instructor; Raymond J. Mooney;Time and Place;Tu-Th 2:00-3:30, PAI 5.60;Course Information;Click here for the course information sheet;and the course syllabus.;Text;Machine;Learning;Lecture Slides; Introduction to Machine Learning; Concept Learning and Generality Ordering; Decision-Tree Learning; Experimental Evaluation; Computational Learning Theory; Rule Learning and Inductive Logic Programming; Neural Network Learning; Clustering and Unsupervised Learning; Bayesian Learning; Instance-Based Learning; Explanation-Based Learning;Assignments;See the files in /u/mooney/ml-code on the department network;for code and traces.; Homework 1; Homework 2; Homework 3; Homework 4; Homework 5;Final Project; Project Suggestions (from Spring 95); Paper Format Outline (Talk Version);|The hyperlink exists because both webpages are related to Raymond J. Mooney's teaching and research in machine learning. The CS 395T course page lists his course details, while his homepage explicitly mentions the course and links to broader research in machine learning, indicating a direct connection between the course and his academic profile.|Raymond J. Mooney's Homepage;Raymond J. Mooney;Associate Professor of Computer;Sciences, The University of Texas at Austin.; B.S. in Computer Engineering, University of Illinois at Urbana/Champaign, 1983; M.S. in Computer Science, University of Illinois at Urbana/Champaign, 1985; Ph.D. in Computer Science, University of Illinois at Urbana/Champaign,;1988;Research Interests;My current research interests in artificial intelligence are primarily;in the area of machine learning. They include:; Natural Language Acquisition: Learning parsers, lexicons,; information extraction, and word sense disambiguation from examples.; Inductive Logic Programming: Learning Prolog programs from examples.; Knowledge-Base and Theory Refinement: Automatically modifying rule bases and Bayesian networks; to fit empirical data.; Search-Control Acquisition: Learning to improve planning efficiency and quality.; Comparing and combining neural-network and symbolic learning.;For more information and publications, see the;machine learning home page .;Here's my vita and my finger information.;Course Information;Fall 1996; CS 351: LISP and Symbolic Programming; CS 395T: Machine Learning;Spring 1997; CS 395T: Artificial Intelligence II;Personal History;I grew up in the 60's and 70's in the small town of O'Fallon Illinois where;starting in 1975 I attended O'Fallon;Township Highschool. Starting in the fall of 1979, I went to the University of Illinois in Champaign-Urbana;to obtain all of the degrees listed above. In December 1987, I completed my;Ph.D. thesis in the Explanation-Based Learning;Group under the direction of Prof.;Gerald Dejong and then began my position here in The Department of Computer Sciences at the The University of Texas at Austin.;Contact Information; Office:;4.130B Taylor Hall, (512) 471-9558; Email address:;mooney@cs.utexas.edu; Fax:;(512) 471-8885; Postal address:;Department of Computer Sciences;The University of Texas at Austin;Austin,;Texas;78712-1188;U.S.A.; Home address:;11919 Meadowfire Dr.;Austin,; Texas 78758;U.S.A.;",
+    "Jeff Thomas's Homepage;Jeff Thomas's Homepage;Contact Information;Publications;Software Systems Generator Research Group;Photo Album;Favorite Internet Sites;University;of Texas (UT);Computer Sciences (CS) Department;Applied;Research Laboratories (ARL);Electrical;and Computer Engineering (ECE) Department;EDS;Financial Trading & Technology Center (FTTC);Keyword Search UT;Academic;Calendars;UT Sports;Hook'Em.com;(aka \"Ultimate Longhorn Site\");UT;Football Schedule;Austin;Texas;[;Jeff Thomas |;Computer Sciences Department |;University of Texas |;Austin;];Last modified: 10 October 1996;jthomas@cs.utexas.edu;|Jeff Thomas's homepage lists his contact information and affiliations within the Computer Sciences Department at UT, while Sammy's page includes links to various CS resources and departments. The hyperlink likely exists because both are faculty members in the same department, and linking facilitates navigation between related research, teaching, and contact information.|Sammy at UT; AltaVista; StartingPoint; Yahoo; Lycos; Maps; Reference; Weather; White Pages; Yellow Pages; CNN; Department of Computer Science; University of Texas at Austin;sammy@cs.utexas.edu;;Congress shall make no law respecting an establishment of religion, or;prohibiting the free exercise thereof; or abridging the freedom of;speech, or of the press; or the right of the people peaceably to;assemble, and to petition the government for a redress of grievances.; The Constitution of the United States of America; Research; Prof. Calvin Lin; Prof. Robert van de Geijn; The ZPL Project; Parallel Linear Algebra Package; Schedule;; cs381k - Artificial Intelligence;; cs395T - Topics in Distributed Computing;; cs395T - Parallel Languages and Compilers;; cs380L - Advanced Operating Systems; Projects/Experiments; World Wide Herbarium; PLAPACKERs Sign-In Page; Hypertext C-code; Anagram Server; University of Texas; Department of Computer Science; UT Library (WWW); UT Library (tn3270); Friends; Nils \"Virtual-Man\" Reker; Yanni (not the musician); Jeff (aka Mr. Hockey); Andrea; Hamilton Technologies, Inc.; Family; \"Pops\" Guyer: JHU Public Health; Mom: Northwestern Anthropology; Kate; Nate;; Activities; Texas Swimming; Swimming Links; The Yellow Pages of Swimming; Entertainment; Mr. Showbiz;; The Austin Chronicle; Pollstar Concert Database;;; Computers; HTML Quick Reference Guide; CLC Research; Dell; Fringe Ryder Laptop Info; World Wide Web Consortium; Miscellaneous; The Boston-Cam; HotList-List; Travelocity; Office Address; Taylor Hall 5.112; Department of Computer Science; University of Texas at Austin; Austin, TX 78712; (512) 471-9578;; Home Address; 9417 Great Hills Trl Apt 2048; Austin, TX 78759-6363; (512) 349-2419;; sammy@cs.utexas.edu;The opinions expressed here are mine and do not necessarily represent the views of the University of Texas.; Last Update: 9/9/96;",
+    "UTCS Home Page;General Information;; Faculty Recruiting 1996-97;; Department Overview;; Research Groups;; Related Programs;; Academic Information; (Admission Requirements, Course Descriptions, Catalogs);;; Department Publications;; Computing Facilities; Upcoming Events;; Public calendar;; Seminars (utcs.talks);; Visitor Schedules;Pages and People;; Classes;; Personal Pages;; Student Organizations;; Alumni Links;; Finding People;; Faculty/Staff Directory;The University;WWW Information;gripe@cs.utexas.edu;|Xue Lu's home page lists UT Austin as their current university and department, and includes contact information with the UTCS faculty/staff directory. The UTCS home page features faculty recruiting and departmental information, suggesting a hyperlink connects the student's academic affiliation to the department's official resources.|Xue Lu's Home Page;Xue Lu's Home Page; Graduate Student; Current Work;TA Work:;CS 356 Computer Networks;Other Classes; About Myself;Tsinghua University; --My undergraduate institute;China; --Where I am from;Department of Computer Science; --Where I study;UT Austin; --My university;Austin, Texas; --Where I live;; Academic Links;Internet and WWW;Computer Science Areas;Computer Languages and Systems;IEEE; ACM;: [ SIGCOMM |; SIGMOD |; SIGLINK |; SIGGRAPH |; SIGMM95 |; SIGIR ];Computer Companies;; Other Links; Online Shopping; -- A Cool Site to Buy Chinese Music; Current News;Job Hunt;Weather Forcast;Dictionary;; Contact Information; On Campus:; Dept of CS; Univ. of Texas at Austin; Austin, TX 78712; Current addr:; Microsoft Corporation; Tel: (206)936-6485(O); (206)558-4127(H); E-mail: luxue@cs.utexas.edu; xuelu@microsoft.com;;;Thanks for coming!;Last Modified: Jan 14, 1996;luxue@cs.utexas.edu;",
+    "Sriram Rao - Home Page;Sriram Rao;Current Research:;Involved in the design/implementation of a Multimedia File System;Operating Systems support for Multimedia;I am working in the Multimedia;Group at the Computer Sciences;Department ,;The University of Texas at Austin.;My advisor is Prof. Harrick;Vin;Publications;Mine;Group;Contact Information;Office;TAY 4.115A;(512) 471-9507;TAY 5.152;(512) 471-9589;Email :;sriram@cs.utexas.edu;Department of Computer Sciences, TAY 2.124;The University of Texas at Austin;Austin, TX 78712-1188;Miscellaneous;Other;Interesting WWW Pages;Pictures;of UT Tower;Austin is;the capital of Texas and is located in the Central Texas hill country.;Click Here;for more information on Austin Kannada Koota.;Click Here for information;about Austin Tamil Sangam.;If you have comments,;please free to send me e-mail.;|The hyperlink likely exists because Sriram Rao is a member of the Distributed Multimedia Computing Laboratory at the University of Texas at Austin, and his research aligns with the lab's focus on multimedia file systems and operating system support for multimedia. This connection justifies a link from the lab's homepage to his personal page.|Multimedia Lab's Home Page; Distributed Multimedia Computing Laboratory; The University of Texas at Austin; Welcome to the Distributed Multimedia Computing Laboratory !;; The main objective of our research is to investigate a wide range;of research issues in the area of Multimedia Systems. Our current;research focuses on the design of multimedia storage servers,;network and transport protocols for digital audio and video, and;multiresolution multimedia databases. The Distributed Multimedia;Computing Laboratory (DMCL) is a part of the Department;of Computer Sciences at the University of Texas at Austin.; Sponsors; Research work being carried out in the Distributed Multimedia;Computing Laboratory is sponsored by various industrial and federal;institutions including the AT&T Foundation, IBM, Intel, National Science Foundation,;NASA, Microsoft, Mitsubishi Electric Research Laboratory (MERL), Sun Microsystems;Inc., and The University of Texas at Austin.; Table of contents; Research Agenda; Papers and Relevant Technical Reports; List of Members; Call for Papers;; We would like to hear from you! Send your;comments/suggestions to:;multimedia@cs.utexas.edu;;",
+    "Pawan Goyal's Home Page; Research Summary; Publications; Multimedia Network Protocols; Multimedia File Systems; Multimedia Operating Systems; Affiliation;I am with the Multimedia Group at;the Department of Computer Sciences at;The University of Texas at Austin.;; Getting in touch ...;; email : pawang@cs.utexas.edu;; Res (512) 371-3968;Off (512) 471-9507; Fax (512) 471-7866;; Res:; 109 W 39th St #214,; Austin, TX 78751.;Off:; The University of Texas at Austin; Department of Computer Sciences, TAY 2.124; Austin, TX 78712-1188;;For more information, you can finger pawang@cs.utexas.edu.; You can also check if I am logged on.;;Comments to pawang@cs.utexas.edu;"
+  ],
+  "samples": [
+    {
+      "sample_id": 0,
+      "source_path_idx": 277,
+      "query": {
+        "segment": [
+          98,
+          96
+        ],
+        "nl_idx": 0,
+        "start_node": 98,
+        "end_node": 96
+      },
+      "positives": [
+        {
+          "type": "d+_1",
+          "description": "同一低多样性路径的第二段",
+          "segment": [
+            97
+          ],
+          "nl_idx": 1,
+          "source_path_idx": 277
+        }
+      ],
+      "negatives": [],
+      "num_positives": 1,
+      "num_negatives": 0
+    },
+    {
+      "sample_id": 1,
+      "source_path_idx": 281,
+      "query": {
+        "segment": [
+          99,
+          96
+        ],
+        "nl_idx": 2,
+        "start_node": 99,
+        "end_node": 96
+      },
+      "positives": [
+        {
+          "type": "d+_1",
+          "description": "同一低多样性路径的第二段",
+          "segment": [
+            97
+          ],
+          "nl_idx": 1,
+          "source_path_idx": 281
+        }
+      ],
+      "negatives": [],
+      "num_positives": 1,
+      "num_negatives": 0
+    },
+    {
+      "sample_id": 2,
+      "source_path_idx": 454,
+      "query": {
+        "segment": [
+          64,
+          138
+        ],
+        "nl_idx": 3,
+        "start_node": 64,
+        "end_node": 138
+      },
+      "positives": [
+        {
+          "type": "d+_1",
+          "description": "同一低多样性路径的第二段",
+          "segment": [
+            0,
+            83
+          ],
+          "nl_idx": 4,
+          "source_path_idx": 454
+        }
+      ],
+      "negatives": [],
+      "num_positives": 1,
+      "num_negatives": 0
+    },
+    {
+      "sample_id": 3,
+      "source_path_idx": 606,
+      "query": {
+        "segment": [
+          149,
+          32
+        ],
+        "nl_idx": 5,
+        "start_node": 149,
+        "end_node": 32
+      },
+      "positives": [
+        {
+          "type": "d+_1",
+          "description": "同一低多样性路径的第二段",
+          "segment": [
+            118
+          ],
+          "nl_idx": 6,
+          "source_path_idx": 606
+        }
+      ],
+      "negatives": [],
+      "num_positives": 1,
+      "num_negatives": 0
+    }
+  ]
+}

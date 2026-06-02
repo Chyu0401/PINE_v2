@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "/root/PINE/main_stage2_rebuttal.py", line 37, in <module>
+    from path_utils_ import (
+  File "/root/PINE/path_utils_.py", line 13, in <module>
+    from vllm import LLM, SamplingParams
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/__init__.py", line 12, in <module>
+    from vllm.engine.arg_utils import AsyncEngineArgs, EngineArgs
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/engine/arg_utils.py", line 18, in <module>
+    from vllm.config import (BlockSize, CacheConfig, CacheDType, CompilationConfig,
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/vllm/config.py", line 25, in <module>
+    from transformers import PretrainedConfig
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/transformers/__init__.py", line 27, in <module>
+    from . import dependency_versions_check
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/transformers/dependency_versions_check.py", line 16, in <module>
+    from .utils.versions import require_version, require_version_core
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/transformers/utils/__init__.py", line 24, in <module>
+    from .auto_docstring import (
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/transformers/utils/auto_docstring.py", line 30, in <module>
+    from .generic import ModelOutput
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/transformers/utils/generic.py", line 53, in <module>
+    from ..model_debugging_utils import model_addition_debugger_context
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/transformers/model_debugging_utils.py", line 35, in <module>
+    import torch.distributed.tensor
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/torch/distributed/tensor/__init__.py", line 4, in <module>
+    import torch.distributed.tensor._ops  # force import all built-in dtensor ops
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/torch/distributed/tensor/_ops/__init__.py", line 7, in <module>
+    from ._pointwise_ops import *  # noqa: F403
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/torch/distributed/tensor/_ops/_pointwise_ops.py", line 585, in <module>
+    aten._foreach_cos_.default,
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/torch/_ops.py", line 1243, in __getattr__
+    opoverloadpacket = OpOverloadPacket(
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/torch/_ops.py", line 1025, in __init__
+    _has_script_object_arg(schema) for schema in self._schemas.values()
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/torch/_ops.py", line 1049, in _schemas
+    return {
+  File "/root/miniconda3/envs/PINE/lib/python3.10/site-packages/torch/_ops.py", line 1050, in <dictcomp>
+    overload_name: torch._C._get_schema(self._qualified_op_name, overload_name)
+KeyboardInterrupt

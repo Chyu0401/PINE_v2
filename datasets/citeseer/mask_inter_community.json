@@ -1,0 +1,28 @@
+{
+  "dataset": "citeseer",
+  "num_anchors": 318,
+  "cuttoff": 0.01,
+  "neg_margin": 0.1,
+  "n_samples_processed": 2964,
+  "n_negs_examined": 107418,
+  "n_suppressed": 12490,
+  "pct_suppressed": 11.627473980152303,
+  "n_suppressed_inter": 58,
+  "n_suppressed_intra": 12432,
+  "pct_suppressed_inter": 0.4643714971977582,
+  "by_type": {
+    "d-_1": {
+      "total": 26628,
+      "suppressed": 1626,
+      "pct_suppressed_of_type": 6.106354213609734,
+      "pct_inter_of_suppressed": 0.5535055350553506
+    },
+    "d-_2": {
+      "total": 80790,
+      "suppressed": 10864,
+      "pct_suppressed_of_type": 13.447208812971903,
+      "pct_inter_of_suppressed": 0.45103092783505155
+    }
+  },
+  "note": "proxy using frozen Qwen3-Embedding-0.6B node features; labels exact"
+}

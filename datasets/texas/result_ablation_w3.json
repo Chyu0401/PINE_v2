@@ -1,0 +1,149 @@
+[
+  {
+    "config": {
+      "dataset": "texas",
+      "epochs": 2,
+      "batch_size": 4,
+      "lr": 0.005,
+      "temperature": 0.07,
+      "seed": 42
+    },
+    "eval_results": [
+      {
+        "epoch": 1,
+        "classification": {
+          "acc": "80.53±6.57",
+          "micro_f1": "80.53±6.57",
+          "macro_f1": "59.48±5.37"
+        },
+        "link_prediction": {
+          "auc": "87.58±2.34",
+          "ap": "89.03±2.70"
+        },
+        "clustering": {
+          "nmi": "0.4168±0.0176",
+          "ari": "0.4131±0.0777",
+          "f1": "0.0490±0.0225",
+          "acc": "0.6588±0.0607"
+        }
+      },
+      {
+        "epoch": 2,
+        "classification": {
+          "acc": "70.53±3.07",
+          "micro_f1": "70.53±3.07",
+          "macro_f1": "41.41±2.84"
+        },
+        "link_prediction": {
+          "auc": "80.22±2.75",
+          "ap": "82.34±2.40"
+        },
+        "clustering": {
+          "nmi": "0.3794±0.0181",
+          "ari": "0.2816±0.0213",
+          "f1": "0.1795±0.0955",
+          "acc": "0.5947±0.0265"
+        }
+      }
+    ],
+    "config_tag": "texas-ablation-no_mask-temp0.07-lr5e-3"
+  },
+  {
+    "config": {
+      "dataset": "texas",
+      "epochs": 2,
+      "batch_size": 4,
+      "lr": 0.005,
+      "temperature": 0.07,
+      "seed": 42
+    },
+    "eval_results": [
+      {
+        "epoch": 1,
+        "classification": {
+          "acc": "77.37±7.74",
+          "micro_f1": "77.37±7.74",
+          "macro_f1": "50.53±10.37"
+        },
+        "link_prediction": {
+          "auc": "88.15±1.92",
+          "ap": "89.61±1.92"
+        },
+        "clustering": {
+          "nmi": "0.3233±0.0140",
+          "ari": "0.3206±0.0376",
+          "f1": "0.1115±0.0887",
+          "acc": "0.5947±0.0305"
+        }
+      },
+      {
+        "epoch": 2,
+        "classification": {
+          "acc": "71.58±4.53",
+          "micro_f1": "71.58±4.53",
+          "macro_f1": "42.19±3.09"
+        },
+        "link_prediction": {
+          "auc": "79.79±2.92",
+          "ap": "82.08±2.71"
+        },
+        "clustering": {
+          "nmi": "0.4247±0.0178",
+          "ari": "0.3244±0.0562",
+          "f1": "0.0803±0.0508",
+          "acc": "0.6096±0.0445"
+        }
+      }
+    ],
+    "config_tag": "texas-ablation-random_partition-temp0.07-lr5e-3"
+  },
+  {
+    "config": {
+      "dataset": "texas",
+      "epochs": 2,
+      "batch_size": 4,
+      "lr": 0.005,
+      "temperature": 0.07,
+      "seed": 42
+    },
+    "eval_results": [
+      {
+        "epoch": 1,
+        "classification": {
+          "acc": "80.53±5.42",
+          "micro_f1": "80.53±5.42",
+          "macro_f1": "60.60±5.23"
+        },
+        "link_prediction": {
+          "auc": "89.78±2.67",
+          "ap": "90.62±2.64"
+        },
+        "clustering": {
+          "nmi": "0.3571±0.0277",
+          "ari": "0.3780±0.0619",
+          "f1": "0.2128±0.1153",
+          "acc": "0.5979±0.0611"
+        }
+      },
+      {
+        "epoch": 2,
+        "classification": {
+          "acc": "71.58±4.53",
+          "micro_f1": "71.58±4.53",
+          "macro_f1": "42.19±3.09"
+        },
+        "link_prediction": {
+          "auc": "83.86±4.27",
+          "ap": "85.54±3.70"
+        },
+        "clustering": {
+          "nmi": "0.4567±0.0331",
+          "ari": "0.2721±0.0763",
+          "f1": "0.1576±0.0737",
+          "acc": "0.5529±0.0807"
+        }
+      }
+    ],
+    "config_tag": "texas-ablation-whole-temp0.07-lr5e-3"
+  }
+]
